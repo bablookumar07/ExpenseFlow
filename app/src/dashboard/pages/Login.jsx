@@ -54,7 +54,7 @@ const Login = () => {
         className="fixed left-4 top-4 z-50 inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-sm font-semibold text-slate-300 shadow-lg transition hover:border-violet-500 hover:bg-violet-500/10 hover:text-violet-400 sm:absolute sm:left-8 sm:top-8"
       >
         <ArrowLeft size={17} />
-        Back to Home
+        Back
       </Link>
 
       <div className="w-full max-w-md">
